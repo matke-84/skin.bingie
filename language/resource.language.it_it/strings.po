@@ -1,0 +1,2394 @@
+# Kodi Media Center language file
+# Addon Name: Bingie
+# Addon id: skin.bingie
+# Addon Provider: matke
+msgid ""
+msgstr ""
+"Project-Id-Version: KODI Skins\n"
+"Report-Msgid-Bugs-To: http://trac.kodi.tv/\n"
+"POT-Creation-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"PO-Revision-Date: 2026-12-08 12:00+01:00\n"
+"Last-Translator: Bingie Skin Team\n"
+"Language-Team: Italian (Italy)\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: it_IT\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+# BINGIE Strings
+
+#. first letter of 'Season'
+msgctxt "#31000"
+msgid "S"
+msgstr "S"
+
+#. first letter of 'Episode'
+msgctxt "#31001"
+msgid "E"
+msgstr "E"
+
+#. short naming for 'Episode'
+msgctxt "#31002"
+msgid "Ep"
+msgstr "Ep"
+
+msgctxt "#31003"
+msgid "Header text color"
+msgstr "Colore testo intestazione"
+
+msgctxt "#31004"
+msgid "Moving focus frame"
+msgstr "Cornice di selezione mobile"
+
+msgctxt "#31005"
+msgid "General skin settings"
+msgstr "Impostazioni generali della skin"
+
+msgctxt "#31006"
+msgid "Configure ratings list"
+msgstr "Configura elenco valutazioni"
+
+msgctxt "#31007"
+msgid "New Episodes"
+msgstr "Nuovi episodi"
+
+msgctxt "#31008"
+msgid "color for indicator background"
+msgstr "Colore sfondo indicatore"
+
+msgctxt "#31009"
+msgid "Use advanced layout"
+msgstr "Usa layout avanzato"
+
+msgctxt "#31010"
+msgid "Playback & OSD"
+msgstr "Riproduzione e OSD"
+
+msgctxt "#31011"
+msgid "Button focused text color (keyboard)"
+msgstr "Colore testo pulsante selezionato (tastiera)"
+
+msgctxt "#31012"
+msgid "Up next addon options"
+msgstr "Opzioni add-on Up Next"
+
+msgctxt "#31013"
+msgid "Configure shortcuts"
+msgstr "Configura scorciatoie"
+
+msgctxt "#31014"
+msgid "Edit menu shortcuts and home widgets"
+msgstr "Modifica scorciatoie del menu e widget della home"
+
+msgctxt "#31015"
+msgid "Button text color"
+msgstr "Colore testo pulsante"
+
+msgctxt "#31016"
+msgid "Bingie playback & OSD"
+msgstr "Riproduzione e OSD Bingie"
+
+msgctxt "#31017"
+msgid "Use alternative video OSD layout"
+msgstr "Usa layout OSD video alternativo"
+
+# DO NOT TRANSLATE THIS STRING!!!
+msgctxt "#31018"
+msgid "Bingie Landscape"
+msgstr ""
+
+msgctxt "#31019"
+msgid "Progress bar color"
+msgstr "Colore barra di avanzamento"
+
+msgctxt "#31020"
+msgid "Progress bar background color"
+msgstr "Colore sfondo barra di avanzamento"
+
+msgctxt "#31021"
+msgid "Watch credits"
+msgstr "Guarda i titoli di coda"
+
+msgctxt "#31022"
+msgid "Background settings"
+msgstr "Impostazioni sfondo"
+
+msgctxt "#31023"
+msgid "Rated"
+msgstr "Classificato"
+
+msgctxt "#31024"
+msgid "Force stop playback on fullscreen exit (except Live TV)"
+msgstr "Interrompi la riproduzione all'uscita dallo schermo intero (tranne TV in diretta)"
+
+msgctxt "#31025"
+msgid "Categories"
+msgstr "Categorie"
+
+msgctxt "#31026"
+msgid "MPAA color panel"
+msgstr "Pannello colore MPAA"
+
+# DO NOT TRANSLATE THIS STRING!!!
+msgctxt "#31027"
+msgid "Bingie Poster"
+msgstr ""
+
+msgctxt "#31028"
+msgid "Display tags on widgets"
+msgstr "Mostra tag nei widget"
+
+msgctxt "#31029"
+msgid "Pink"
+msgstr "Rosa"
+
+msgctxt "#31030"
+msgid "OSD plot text color"
+msgstr "Colore testo trama OSD"
+
+msgctxt "#31031"
+msgid "Set number of roles to show in cast info"
+msgstr "Imposta il numero di ruoli da mostrare nelle info del cast"
+
+msgctxt "#31032"
+msgid "OSD progress bar background color"
+msgstr "Colore sfondo barra di avanzamento OSD"
+
+msgctxt "#31033"
+msgid "OSD progress bar color"
+msgstr "Colore barra di avanzamento OSD"
+
+msgctxt "#31034"
+msgid "Parents strongly cautioned panel color"
+msgstr "Colore pannello PG-13 (forte cautela per i genitori)"
+
+msgctxt "#31035"
+msgid "Movies in progress"
+msgstr "Film in corso"
+
+msgctxt "#31036"
+msgid "Spotlight plot text color"
+msgstr "Colore testo trama Spotlight"
+
+msgctxt "#31037"
+msgid "Set default limit for items in widgets"
+msgstr "Imposta il limite predefinito di elementi nei widget"
+
+msgctxt "#31038"
+msgid "Use compact header"
+msgstr "Usa intestazione compatta"
+
+msgctxt "#31039"
+msgid "Enable 'New Episodes' indicator"
+msgstr "Abilita indicatore 'Nuovi episodi'"
+
+msgctxt "#31040"
+msgid "Now playing"
+msgstr "In riproduzione"
+
+msgctxt "#31041"
+msgid "Bingie splash image"
+msgstr "Immagine di avvio Bingie"
+
+msgctxt "#31042"
+msgid "Enable studio logo"
+msgstr "Abilita logo dello studio"
+
+msgctxt "#31043"
+msgid "OSD progress bar cache color"
+msgstr "Colore cache barra di avanzamento OSD"
+
+msgctxt "#31044"
+msgid "Video info dialog"
+msgstr "Finestra info video"
+
+msgctxt "#31045"
+msgid "Enable air date"
+msgstr "Abilita data di messa in onda"
+
+msgctxt "#31046"
+msgid "Anime"
+msgstr "Anime"
+
+msgctxt "#31047"
+msgid "Secondary text color"
+msgstr "Colore testo secondario"
+
+msgctxt "#31048"
+msgid "Home main menu focused icon color"
+msgstr "Colore icona selezionata del menu principale della home"
+
+msgctxt "#31049"
+msgid "Music & Musicals"
+msgstr "Musica e musical"
+
+msgctxt "#31050"
+msgid "All movies"
+msgstr "Tutti i film"
+
+msgctxt "#31051"
+msgid "All shows"
+msgstr "Tutte le serie"
+
+msgctxt "#31052"
+msgid "Select weather fanart"
+msgstr "Seleziona fanart meteo"
+
+msgctxt "#31053"
+msgid "You can select which palette is displayed by default when the color picker is called."
+msgstr "Puoi scegliere quale tavolozza mostrare di default quando si apre il selettore colore."
+
+msgctxt "#31054"
+msgid "Select a default palette for color picker"
+msgstr "Seleziona una tavolozza predefinita per il selettore colore"
+
+msgctxt "#31055"
+msgid "Default palette for color picker"
+msgstr "Tavolozza predefinita per il selettore colore"
+
+# DO NOT TRANSLATE THIS STRING!!!
+msgctxt "#31056"
+msgid "Landscape"
+msgstr ""
+
+msgctxt "#31057"
+msgid "OSD button color"
+msgstr "Colore pulsanti OSD"
+
+msgctxt "#31058"
+msgid "Customize shows hub"
+msgstr "Personalizza hub serie TV"
+
+msgctxt "#31059"
+msgid "remaining"
+msgstr "rimanenti"
+
+msgctxt "#31060"
+msgid "Show/hide OSD buttons"
+msgstr "Mostra/nascondi pulsanti OSD"
+
+msgctxt "#31061"
+msgid "for"
+msgstr "per"
+
+msgctxt "#31062"
+msgid "YouTube"
+msgstr "YouTube"
+
+msgctxt "#31063"
+msgid "Show chapter marks"
+msgstr "Mostra marcatori dei capitoli"
+
+msgctxt "#31064"
+msgid "No items in this category."
+msgstr "Nessun elemento in questa categoria."
+
+msgctxt "#31065"
+msgid "Up Next"
+msgstr "A seguire"
+
+msgctxt "#31066"
+msgid "Watch"
+msgstr "Guarda"
+
+msgctxt "#31067"
+msgid "Always hide"
+msgstr "Nascondi sempre"
+
+msgctxt "#31068"
+msgid "Alternative playback & OSD"
+msgstr "Riproduzione e OSD alternativi"
+
+msgctxt "#31069"
+msgid "Trailer source"
+msgstr "Fonte trailer"
+
+msgctxt "#31070"
+msgid "Watch Season"
+msgstr "Guarda stagione"
+
+msgctxt "#31071"
+msgid "Settings level"
+msgstr "Livello impostazioni"
+
+msgctxt "#31072"
+msgid "Enable autoclose video OSD"
+msgstr "Abilita chiusura automatica OSD video"
+
+msgctxt "#31073"
+msgid "Lock view"
+msgstr "Blocca vista"
+
+msgctxt "#31074"
+msgid "Unlock view"
+msgstr "Sblocca vista"
+
+msgctxt "#31075"
+msgid "Enable startup animation in 4K"
+msgstr "Abilita animazione di avvio in 4K"
+
+msgctxt "#31076"
+msgid "Switch Profiles"
+msgstr "Cambia profilo"
+
+msgctxt "#31077"
+msgid "Home main menu icon color"
+msgstr "Colore icone del menu principale della home"
+
+msgctxt "#31078"
+msgid "Select weather icons"
+msgstr "Seleziona icone meteo"
+
+msgctxt "#31079"
+msgid "Bingeworthy TV Shows"
+msgstr "Serie TV da maratona"
+
+msgctxt "#31080"
+msgid "OSD sublabel text color"
+msgstr "Colore testo sottoetichetta OSD"
+
+msgctxt "#31081"
+msgid "Restricted panel color"
+msgstr "Colore pannello R (Restricted)"
+
+msgctxt "#31082"
+msgid "Select which buttons to show in video info"
+msgstr "Seleziona quali pulsanti mostrare nelle info video"
+
+msgctxt "#31083"
+msgid "Animate music background"
+msgstr "Anima sfondo musica"
+
+msgctxt "#31084"
+msgid "Additional video info icon color"
+msgstr "Colore icona info video aggiuntive"
+
+msgctxt "#31085"
+msgid "Flags text color"
+msgstr "Colore testo flag"
+
+msgctxt "#31086"
+msgid "Add to My List"
+msgstr "Aggiungi a La mia lista"
+
+msgctxt "#31087"
+msgid "Autoclose OSD time"
+msgstr "Tempo di chiusura automatica OSD"
+
+msgctxt "#31088"
+msgid "Live TV"
+msgstr "TV in diretta"
+
+msgctxt "#31089"
+msgid "Crew"
+msgstr "Troupe"
+
+msgctxt "#31090"
+msgid "Large color icons"
+msgstr "Icone a colori grandi"
+
+msgctxt "#31091"
+msgid "Remove from My List"
+msgstr "Rimuovi da La mia lista"
+
+msgctxt "#31092"
+msgid "Show OSD info panel on pause"
+msgstr "Mostra pannello info OSD in pausa"
+
+msgctxt "#31093"
+msgid "Progress bar text color"
+msgstr "Colore testo barra di avanzamento"
+
+msgctxt "#31094"
+msgid "Wikipedia"
+msgstr "Wikipedia"
+
+# DO NOT TRANSLATE THIS STRING!!!
+msgctxt "#31095"
+msgid "Bingie Seasons"
+msgstr ""
+
+msgctxt "#31096"
+msgid "OSD primary text color"
+msgstr "Colore testo principale OSD"
+
+msgctxt "#31097"
+msgid "OSD details row text color"
+msgstr "Colore testo riga dettagli OSD"
+
+msgctxt "#31098"
+msgid "Not rated panel color"
+msgstr "Colore pannello non classificato (NR)"
+
+# DO NOT TRANSLATE THIS STRING!!!
+msgctxt "#31099"
+msgid "Square"
+msgstr ""
+
+msgctxt "#31100"
+msgid "Starring"
+msgstr "Con"
+
+msgctxt "#31101"
+msgid "Recently added TV Shows"
+msgstr "Serie TV aggiunte di recente"
+
+msgctxt "#31102"
+msgid "Label text color"
+msgstr "Colore testo etichetta"
+
+msgctxt "#31103"
+msgid "OSD label text color"
+msgstr "Colore testo etichetta OSD"
+
+msgctxt "#31104"
+msgid "Rotten Tomatoes Audience Rating"
+msgstr "Valutazione del pubblico Rotten Tomatoes"
+
+msgctxt "#31105"
+msgid "color for indicator text"
+msgstr "Colore testo indicatore"
+
+msgctxt "#31106"
+msgid "Randomize images (multi-image only)"
+msgstr "Immagini casuali (solo multi-immagine)"
+
+msgctxt "#31107"
+msgid "Disable clearlogo (use text title instead)"
+msgstr "Disattiva clearlogo (usa il titolo testuale)"
+
+msgctxt "#31108"
+msgid "Released"
+msgstr "Uscita"
+
+msgctxt "#31109"
+msgid "Video playback"
+msgstr "Riproduzione video"
+
+msgctxt "#31110"
+msgid "TMDb Movies, TV Shows and People"
+msgstr "Film, serie TV e persone TMDb"
+
+msgctxt "#31111"
+msgid "Show premiere date instead of year"
+msgstr "Mostra la data della prima invece dell'anno"
+
+msgctxt "#31112"
+msgid "Finishes at"
+msgstr "Termina alle"
+
+msgctxt "#31113"
+msgid "Auto show submenu"
+msgstr "Mostra automaticamente il sottomenu"
+
+msgctxt "#31114"
+msgid "Show extended info"
+msgstr "Mostra info estese"
+
+msgctxt "#31115"
+msgid "Home screen layout"
+msgstr "Layout della schermata home"
+
+msgctxt "#31116"
+msgid "Rotten Tomatoes Rating"
+msgstr "Valutazione Rotten Tomatoes"
+
+msgctxt "#31117"
+msgid "Delayed"
+msgstr "Ritardato"
+
+msgctxt "#31118"
+msgid "Ratings and studio logo visibility"
+msgstr "Visibilità valutazioni e logo dello studio"
+
+msgctxt "#31119"
+msgid "Show large thumbnail"
+msgstr "Mostra miniatura grande"
+
+msgctxt "#31120"
+msgid "Enable details icons (cast, director, genre...)"
+msgstr "Abilita icone dettagli (cast, regista, genere...)"
+
+msgctxt "#31121"
+msgid "for You"
+msgstr "per te"
+
+# DO NOT TRANSLATE THIS STRING!!!
+msgctxt "#31122"
+msgid "Bingie Square"
+msgstr ""
+
+msgctxt "#31123"
+msgid "Enable moving focus frame in home & hubs"
+msgstr "Abilita cornice di selezione mobile in home e hub"
+
+msgctxt "#31124"
+msgid "Metacritic Rating"
+msgstr "Valutazione Metacritic"
+
+msgctxt "#31125"
+msgid "Always visible"
+msgstr "Sempre visibile"
+
+msgctxt "#31126"
+msgid "Favorites"
+msgstr "Preferiti"
+
+msgctxt "#31127"
+msgid "Volume indicator color"
+msgstr "Colore indicatore volume"
+
+msgctxt "#31128"
+msgid "Recently played"
+msgstr "Riprodotti di recente"
+
+msgctxt "#31129"
+msgid "Volume indicator style"
+msgstr "Stile indicatore volume"
+
+msgctxt "#31130"
+msgid "Show OSD buffering progress during video playback"
+msgstr "Mostra avanzamento del buffering OSD durante la riproduzione video"
+
+msgctxt "#31131"
+msgid "Recently Added Artists"
+msgstr "Artisti aggiunti di recente"
+
+msgctxt "#31132"
+msgid "Home main menu/submenu focused text color"
+msgstr "Colore testo selezionato menu principale/sottomenu della home"
+
+msgctxt "#31133"
+msgid "Jump to a specific time"
+msgstr "Vai a un punto preciso"
+
+# DO NOT TRANSLATE THIS STRING!!!
+msgctxt "#31134"
+msgid "Panel"
+msgstr ""
+
+msgctxt "#31135"
+msgid "Home main menu/submenu text color"
+msgstr "Colore testo menu principale/sottomenu della home"
+
+msgctxt "#31136"
+msgid "Enable zoom effect"
+msgstr "Abilita effetto zoom"
+
+msgctxt "#31137"
+msgid "Settings for recordings"
+msgstr "Impostazioni registrazioni"
+
+msgctxt "#31138"
+msgid "Cancel recording of this episode only"
+msgstr "Annulla la registrazione solo di questo episodio"
+
+msgctxt "#31139"
+msgid "Cancel recording of all episodes"
+msgstr "Annulla la registrazione di tutti gli episodi"
+
+msgctxt "#31140"
+msgid "Letterboxd Rating"
+msgstr "Valutazione Letterboxd"
+
+msgctxt "#31141"
+msgid "Display tags in views"
+msgstr "Mostra tag nelle viste"
+
+msgctxt "#31142"
+msgid "Prefer mini TV guide on fullscreen"
+msgstr "Preferisci la mini guida TV a schermo intero"
+
+msgctxt "#31143"
+msgid "Plot text color"
+msgstr "Colore testo trama"
+
+msgctxt "#31144"
+msgid "Select which info to show in details row"
+msgstr "Seleziona quali info mostrare nella riga dettagli"
+
+msgctxt "#31145"
+msgid "MPAA"
+msgstr "MPAA"
+
+msgctxt "#31146"
+msgid "Duration/total seasons"
+msgstr "Durata/stagioni totali"
+
+msgctxt "#31147"
+msgid "Inactive"
+msgstr "Inattivo"
+
+msgctxt "#31148"
+msgid "Trakt Manager"
+msgstr "Trakt Manager"
+
+msgctxt "#31149"
+msgid "with"
+msgstr "con"
+
+msgctxt "#31150"
+msgid "and"
+msgstr "e"
+
+msgctxt "#31151"
+msgid "Background overlay color"
+msgstr "Colore sovrapposizione sfondo"
+
+msgctxt "#31152"
+msgid "Bingie animation"
+msgstr "Animazione Bingie"
+
+msgctxt "#31153"
+msgid "Trakt"
+msgstr "Trakt"
+
+msgctxt "#31154"
+msgid "Startup animations"
+msgstr "Animazioni di avvio"
+
+msgctxt "#31155"
+msgid "Add/remove favorites"
+msgstr "Aggiungi/rimuovi preferiti"
+
+msgctxt "#31156"
+msgid "Ratings & studio logo"
+msgstr "Valutazioni e logo dello studio"
+
+msgctxt "#31157"
+msgid "Primary text color"
+msgstr "Colore testo principale"
+
+msgctxt "#31158"
+msgid "Thumbs up/down options"
+msgstr "Opzioni pollice su/giù"
+
+msgctxt "#31159"
+msgid "Documentaries"
+msgstr "Documentari"
+
+msgctxt "#31160"
+msgid "Exit Bingie"
+msgstr "Esci da Bingie"
+
+msgctxt "#31161"
+msgid "Watch Season 1 Now"
+msgstr "Guarda ora la stagione 1"
+
+msgctxt "#31162"
+msgid "Button disabled text color"
+msgstr "Colore testo pulsante disattivato"
+
+msgctxt "#31163"
+msgid "Trailer delay interval"
+msgstr "Ritardo di avvio trailer"
+
+msgctxt "#31164"
+msgid "No active weather alerts"
+msgstr "Nessuna allerta meteo attiva"
+
+msgctxt "#31165"
+msgid "TMDb Shows"
+msgstr "Serie TV TMDb"
+
+msgctxt "#31166"
+msgid "Customize my list hub"
+msgstr "Personalizza hub La mia lista"
+
+msgctxt "#31167"
+msgid "Configure home screen & menus"
+msgstr "Configura schermata home e menu"
+
+msgctxt "#31168"
+msgid "This skin is designed to give you maximum flexibility in how you arrange your home screen and menus. You can add or remove widgets, define menus and submenus, and more. Use the buttons below to start customizing the skin’s menus and widgets."
+msgstr "Questa skin è pensata per darti la massima flessibilità nell'organizzare la schermata home e i menu. Puoi aggiungere o rimuovere widget, definire menu e sottomenu e molto altro. Usa i pulsanti qui sotto per iniziare a personalizzare menu e widget della skin."
+
+msgctxt "#31169"
+msgid "Disable dummy spotlight widget"
+msgstr "Disattiva widget spotlight fittizio"
+
+msgctxt "#31170"
+msgid "Reset menu to skin defaults"
+msgstr "Ripristina il menu ai valori predefiniti della skin"
+
+msgctxt "#31171"
+msgid "If you see weird behavior on your home menu or you just want to start fresh and get the most out of this skin, you can reset the menu structures to the skins default settings with the button below."
+msgstr "Se noti comportamenti strani nel menu home o vuoi semplicemente ricominciare da capo e sfruttare al meglio questa skin, puoi ripristinare la struttura dei menu alle impostazioni predefinite con il pulsante qui sotto."
+
+msgctxt "#31172"
+msgid "Who's watching Bingie?"
+msgstr "Chi guarda Bingie?"
+
+msgctxt "#31173"
+msgid "Auto play trailers in home & hubs"
+msgstr "Riproduci automaticamente i trailer in home e negli hub"
+
+msgctxt "#31174"
+msgid "Focused color for home tiles and widgets"
+msgstr "Colore di selezione per riquadri e widget della home"
+
+msgctxt "#31175"
+msgid "Change shortcut"
+msgstr "Cambia scorciatoia"
+
+msgctxt "#31176"
+msgid "Splash screen settings"
+msgstr "Impostazioni schermata di avvio"
+
+msgctxt "#31177"
+msgid "Title/clearlogo animation when system is idle"
+msgstr "Animazione titolo/clearlogo quando il sistema è inattivo"
+
+msgctxt "#31178"
+msgid "Hide ratings and studio logo on spotlight"
+msgstr "Nascondi valutazioni e logo dello studio nello spotlight"
+
+msgctxt "#31179"
+msgid "Always open fullscreen music playback"
+msgstr "Apri sempre la riproduzione musicale a schermo intero"
+
+msgctxt "#31180"
+msgid "Hide ratings and studio logo on widgets"
+msgstr "Nascondi valutazioni e logo dello studio nei widget"
+
+msgctxt "#31181"
+msgid "Select movie genre icons"
+msgstr "Seleziona icone dei generi film"
+
+msgctxt "#31182"
+msgid "Menu options"
+msgstr "Opzioni menu"
+
+msgctxt "#31183"
+msgid "TMDb Movies"
+msgstr "Film TMDb"
+
+msgctxt "#31184"
+msgid "Replace cast and crew text list with cast and crew images"
+msgstr "Sostituisci l'elenco testuale di cast e troupe con le immagini"
+
+msgctxt "#31185"
+msgid "Spotlight"
+msgstr "Spotlight"
+
+msgctxt "#31186"
+msgid "Search by TMDb Movies, Shows or People"
+msgstr "Cerca film, serie TV o persone su TMDb"
+
+msgctxt "#31187"
+msgid "More info"
+msgstr "Altre info"
+
+msgctxt "#31188"
+msgid "Details options"
+msgstr "Opzioni dettagli"
+
+msgctxt "#31189"
+msgid "Listitem border/panel focused color"
+msgstr "Colore selezionato bordo/pannello elemento"
+
+msgctxt "#31190"
+msgid "Watch Now"
+msgstr "Guarda ora"
+
+msgctxt "#31191"
+msgid "Starting in"
+msgstr "Inizia tra"
+
+msgctxt "#31192"
+msgid "Match"
+msgstr "Affinità"
+
+msgctxt "#31193"
+msgid "Focus frame border size"
+msgstr "Spessore bordo cornice di selezione"
+
+msgctxt "#31194"
+msgid "Supported addons"
+msgstr "Add-on supportati"
+
+msgctxt "#31195"
+msgid "Play from beginning"
+msgstr "Riproduci dall'inizio"
+
+msgctxt "#31196"
+msgid "Last Releases TV Shows"
+msgstr "Ultime uscite serie TV"
+
+msgctxt "#31197"
+msgid "Style for media/codec info"
+msgstr "Stile info media/codec"
+
+msgctxt "#31198"
+msgid "Hide ratings in Plot & Critics"
+msgstr "Nascondi valutazioni in Trama e critica"
+
+msgctxt "#31199"
+msgid "Enable additional details cast thumbnails"
+msgstr "Abilita miniature del cast nei dettagli aggiuntivi"
+
+msgctxt "#31200"
+msgid "Show discart"
+msgstr "Mostra discart"
+
+msgctxt "#31201"
+msgid "Animate discart"
+msgstr "Anima discart"
+
+msgctxt "#31202"
+msgid "Customize search menu"
+msgstr "Personalizza menu di ricerca"
+
+msgctxt "#31203"
+msgid "Background color"
+msgstr "Colore sfondo"
+
+msgctxt "#31204"
+msgid "Customize power menu"
+msgstr "Personalizza menu di spegnimento"
+
+msgctxt "#31205"
+msgid "Onyx"
+msgstr "Onice"
+
+msgctxt "#31206"
+msgid "Music Video Artists"
+msgstr "Artisti di video musicali"
+
+msgctxt "#31207"
+msgid "Use extra fanart"
+msgstr "Usa extra fanart"
+
+msgctxt "#31208"
+msgid "Replace 'Rate This Title' (local library) with 'Add Raiting' (Trakt)"
+msgstr "Sostituisci 'Valuta questo titolo' (libreria locale) con 'Aggiungi valutazione' (Trakt)"
+
+msgctxt "#31209"
+msgid "Loading..."
+msgstr "Caricamento..."
+
+msgctxt "#31210"
+msgid "Classic"
+msgstr "Classico"
+
+msgctxt "#31211"
+msgid "Recently Added Songs"
+msgstr "Brani aggiunti di recente"
+
+msgctxt "#31212"
+msgid "Next episode in"
+msgstr "Prossimo episodio tra"
+
+msgctxt "#31213"
+msgid "Select delay interval for auto trailers"
+msgstr "Seleziona il ritardo per i trailer automatici"
+
+msgctxt "#31214"
+msgid "Replace 'Add to My List' (local library) with 'Add/Remove Favorites' (Trakt)"
+msgstr "Sostituisci 'Aggiungi a La mia lista' (libreria locale) con 'Aggiungi/rimuovi preferiti' (Trakt)"
+
+msgctxt "#31215"
+msgid "Content loading"
+msgstr "Caricamento contenuti"
+
+msgctxt "#31216"
+msgid "Only when OSD active"
+msgstr "Solo quando l'OSD è attivo"
+
+msgctxt "#31217"
+msgid "Reboot to android"
+msgstr "Riavvia in Android"
+
+msgctxt "#31218"
+msgid "Show first unwatched/currently watching episode details in TV Shows info"
+msgstr "Mostra i dettagli del primo episodio non visto/in visione nelle info delle serie TV"
+
+msgctxt "#31219"
+msgid "Random Movies"
+msgstr "Film casuali"
+
+msgctxt "#31220"
+msgid "Header text shadow color"
+msgstr "Colore ombra testo intestazione"
+
+msgctxt "#31221"
+msgid "Media library views"
+msgstr "Viste della libreria multimediale"
+
+msgctxt "#31222"
+msgid "Media details text color"
+msgstr "Colore testo dettagli media"
+
+# DO NOT TRANSLATE THIS STRING!!!
+msgctxt "#31223"
+msgid "List"
+msgstr ""
+
+msgctxt "#31224"
+msgid "PVR guide unfocused item panel color"
+msgstr "Colore pannello elemento non selezionato guida PVR"
+
+msgctxt "#31225"
+msgid "Enable auto scroll for plots/descriptions"
+msgstr "Abilita scorrimento automatico di trame/descrizioni"
+
+msgctxt "#31226"
+msgid "Media details header color"
+msgstr "Colore intestazione dettagli media"
+
+msgctxt "#31227"
+msgid "New & Popular"
+msgstr "Nuovi e popolari"
+
+msgctxt "#31228"
+msgid "Modern"
+msgstr "Moderno"
+
+msgctxt "#31229"
+msgid "More Episodes"
+msgstr "Altri episodi"
+
+msgctxt "#31230"
+msgid "Press up for full keyboard"
+msgstr "Premi su per la tastiera completa"
+
+msgctxt "#31231"
+msgid "seconds"
+msgstr "secondi"
+
+msgctxt "#31232"
+msgid "Don't hide OSD infopanel on fullscreen music playback"
+msgstr "Non nascondere il pannello info OSD nella riproduzione musicale a schermo intero"
+
+msgctxt "#31233"
+msgid "Button focused color"
+msgstr "Colore pulsante selezionato"
+
+msgctxt "#31234"
+msgid "TMDb Movie Collections"
+msgstr "Collezioni di film TMDb"
+
+msgctxt "#31235"
+msgid "Video process information"
+msgstr "Informazioni elaborazione video"
+
+msgctxt "#31236"
+msgid "Details row text color"
+msgstr "Colore testo riga dettagli"
+
+msgctxt "#31237"
+msgid "Use genre colors in EPG timeline"
+msgstr "Usa i colori dei generi nella timeline EPG"
+
+msgctxt "#31238"
+msgid "Lyrics text color"
+msgstr "Colore testo dei testi delle canzoni"
+
+msgctxt "#31239"
+msgid "Use alternative EPG progress indicator"
+msgstr "Usa indicatore di avanzamento EPG alternativo"
+
+msgctxt "#31240"
+msgid "We think you'll like this"
+msgstr "Pensiamo che ti piacerà"
+
+msgctxt "#31241"
+msgid "Age"
+msgstr "Età"
+
+msgctxt "#31242"
+msgid "Skin resources settings"
+msgstr "Impostazioni risorse della skin"
+
+msgctxt "#31243"
+msgid "Show large scrolling text while music playback"
+msgstr "Mostra testo scorrevole grande durante la riproduzione musicale"
+
+msgctxt "#31244"
+msgid "IMDB Top 250"
+msgstr "IMDB Top 250"
+
+msgctxt "#31245"
+msgid "Number of rows to show in timeline"
+msgstr "Numero di righe da mostrare nella timeline"
+
+msgctxt "#31246"
+msgid "Credits & more info"
+msgstr "Crediti e altre info"
+
+msgctxt "#31247"
+msgid "Trailers & more"
+msgstr "Trailer e altro"
+
+msgctxt "#31248"
+msgid "IMDb"
+msgstr "IMDb"
+
+msgctxt "#31249"
+msgid "Enable OSD seek/jump indicator"
+msgstr "Abilita indicatore di ricerca/salto OSD"
+
+msgctxt "#31250"
+msgid "Customize custom hub"
+msgstr "Personalizza hub personalizzato"
+
+msgctxt "#31251"
+msgid "Custom color settings"
+msgstr "Impostazioni colori personalizzati"
+
+msgctxt "#31252"
+msgid "Custom Hub"
+msgstr "Hub personalizzato"
+
+msgctxt "#31253"
+msgid "FAST FORWARD"
+msgstr "AVANTI VELOCE"
+
+msgctxt "#31254"
+msgid "REWIND"
+msgstr "RIAVVOLGI"
+
+msgctxt "#31255"
+msgid "Search by Movies, Shows or Episodes"
+msgstr "Cerca film, serie TV o episodi"
+
+msgctxt "#31256"
+msgid "TV Shows Trending Today"
+msgstr "Serie TV di tendenza oggi"
+
+msgctxt "#31257"
+msgid "Memory Usage"
+msgstr "Utilizzo memoria"
+
+msgctxt "#31258"
+msgid "Enable finish, current & total time for OSD playback"
+msgstr "Abilita ora di fine, tempo attuale e totale nell'OSD di riproduzione"
+
+msgctxt "#31259"
+msgid "Enable animated discart"
+msgstr "Abilita discart animato"
+
+msgctxt "#31260"
+msgid "Panel color"
+msgstr "Colore pannello"
+
+msgctxt "#31261"
+msgid "There are no matches for your search."
+msgstr "Nessun risultato per la tua ricerca."
+
+msgctxt "#31262"
+msgid "In the Bingie skin, the content is organized into dedicated hubs. This layout makes it easy to navigate between categories and find what you’re looking for. Just like on the home screen, you have the ability to add new widgets, remove existing ones, and fully customize their appearance and behavior."
+msgstr "Nella skin Bingie i contenuti sono organizzati in hub dedicati. Questo layout rende facile spostarsi tra le categorie e trovare ciò che cerchi. Proprio come nella schermata home, puoi aggiungere nuovi widget, rimuovere quelli esistenti e personalizzarne completamente aspetto e comportamento."
+
+msgctxt "#31263"
+msgid "Recommended by TMDb"
+msgstr "Consigliati da TMDb"
+
+msgctxt "#31264"
+msgid "Enable snow animation"
+msgstr "Abilita animazione neve"
+
+msgctxt "#31265"
+msgid "Disable all submenus"
+msgstr "Disattiva tutti i sottomenu"
+
+msgctxt "#31266"
+msgid "Enable background animation"
+msgstr "Abilita animazione sfondo"
+
+msgctxt "#31267"
+msgid "General widget settings"
+msgstr "Impostazioni generali widget"
+
+msgctxt "#31268"
+msgid "Disable fanart"
+msgstr "Disattiva fanart"
+
+msgctxt "#31269"
+msgid "Large white icons"
+msgstr "Icone bianche grandi"
+
+msgctxt "#31270"
+msgid "General artwork & details options"
+msgstr "Opzioni generali artwork e dettagli"
+
+msgctxt "#31271"
+msgid "Backup and restore"
+msgstr "Backup e ripristino"
+
+msgctxt "#31272"
+msgid "Backup skin settings"
+msgstr "Backup impostazioni skin"
+
+msgctxt "#31273"
+msgid "Restore skin settings"
+msgstr "Ripristina impostazioni skin"
+
+msgctxt "#31274"
+msgid "Reset skin to default settings"
+msgstr "Ripristina la skin alle impostazioni predefinite"
+
+msgctxt "#31275"
+msgid "Disable Bingie logo on home"
+msgstr "Disattiva logo Bingie nella home"
+
+msgctxt "#31276"
+msgid "Auto hide menu"
+msgstr "Nascondi automaticamente il menu"
+
+msgctxt "#31277"
+msgid "IMDB Top 250 Movies"
+msgstr "IMDB Top 250 film"
+
+msgctxt "#31278"
+msgid "Hide ratings and studio logo while trailer is playing"
+msgstr "Nascondi valutazioni e logo dello studio durante la riproduzione del trailer"
+
+msgctxt "#31279"
+msgid "Dark grey"
+msgstr "Grigio scuro"
+
+msgctxt "#31280"
+msgid "OSD buffering spinner color"
+msgstr "Colore indicatore di buffering OSD"
+
+msgctxt "#31281"
+msgid "Disable items progress bar below title/clearlogo (use default indicator)"
+msgstr "Disattiva barra di avanzamento sotto titolo/clearlogo (usa indicatore predefinito)"
+
+msgctxt "#31282"
+msgid "Prefer red/white additional details icon"
+msgstr "Preferisci icona dettagli aggiuntivi rossa/bianca"
+
+msgctxt "#31283"
+msgid "Prefer white icon on Top 250 sublabel"
+msgstr "Preferisci icona bianca nella sottoetichetta Top 250"
+
+msgctxt "#31284"
+msgid "Enable Top 250 sublabel on home and Bingie views"
+msgstr "Abilita sottoetichetta Top 250 nella home e nelle viste Bingie"
+
+msgctxt "#31285"
+msgid "Overview"
+msgstr "Panoramica"
+
+msgctxt "#31286"
+msgid "36 Hour Forecast"
+msgstr "Previsioni a 36 ore"
+
+msgctxt "#31287"
+msgid "Hourly Forecast"
+msgstr "Previsioni orarie"
+
+msgctxt "#31288"
+msgid "Weekend Forecast"
+msgstr "Previsioni per il weekend"
+
+msgctxt "#31289"
+msgid "10 Day Forecast"
+msgstr "Previsioni a 10 giorni"
+
+msgctxt "#31290"
+msgid "Chance of Precipitation"
+msgstr "Probabilità di precipitazioni"
+
+msgctxt "#31291"
+msgid "Fetching forecast info..."
+msgstr "Recupero previsioni in corso..."
+
+msgctxt "#31292"
+msgid "TV Show status"
+msgstr "Stato serie TV"
+
+msgctxt "#31293"
+msgid "Only for music"
+msgstr "Solo per la musica"
+
+msgctxt "#31294"
+msgid "For episodes and music"
+msgstr "Per episodi e musica"
+
+msgctxt "#31295"
+msgid "TMDb Rating"
+msgstr "Valutazione TMDb"
+
+msgctxt "#31296"
+msgid "Time to show each fanart image"
+msgstr "Durata di visualizzazione di ogni fanart"
+
+msgctxt "#31297"
+msgid "Disable spotlight widget"
+msgstr "Disattiva widget spotlight"
+
+msgctxt "#31298"
+msgid "pixels"
+msgstr "pixel"
+
+msgctxt "#31299"
+msgid "Color-fixed size"
+msgstr "A colori - dimensione fissa"
+
+msgctxt "#31300"
+msgid "Watch It Again Movies"
+msgstr "Guarda di nuovo - Film"
+
+msgctxt "#31301"
+msgid "Auto focus the first unwatched episode in lists"
+msgstr "Seleziona automaticamente il primo episodio non visto negli elenchi"
+
+msgctxt "#31302"
+msgid "Border color for fixed MPAA panel"
+msgstr "Colore bordo pannello MPAA fisso"
+
+msgctxt "#31303"
+msgid "Color"
+msgstr "Colore"
+
+msgctxt "#31304"
+msgid "Prefer TV Show thumbnail for episodes in widgets"
+msgstr "Preferisci la miniatura della serie TV per gli episodi nei widget"
+
+msgctxt "#31305"
+msgid "Decoder"
+msgstr "Decoder"
+
+msgctxt "#31306"
+msgid "UK MPAA (only for US and UK ratings)"
+msgstr "UK MPAA (solo per classificazioni USA e UK)"
+
+msgctxt "#31307"
+msgid "Lyrics overlay color"
+msgstr "Colore sovrapposizione testi delle canzoni"
+
+msgctxt "#31308"
+msgid "Select movie genre fanart"
+msgstr "Seleziona fanart dei generi film"
+
+msgctxt "#31309"
+msgid "MPAA style"
+msgstr "Stile MPAA"
+
+msgctxt "#31310"
+msgid "Hide header"
+msgstr "Nascondi intestazione"
+
+msgctxt "#31311"
+msgid "on IMDB Today"
+msgstr "su IMDB oggi"
+
+msgctxt "#31312"
+msgid "Channel logo/number visibility in TV guide"
+msgstr "Visibilità logo/numero canale nella guida TV"
+
+msgctxt "#31313"
+msgid "Most Played Movies"
+msgstr "Film più riprodotti"
+
+msgctxt "#31314"
+msgid "Most Played TV Shows"
+msgstr "Serie TV più riprodotte"
+
+msgctxt "#31315"
+msgid "Most Watched Movies"
+msgstr "Film più visti"
+
+msgctxt "#31316"
+msgid "Most Watched TV Shows"
+msgstr "Serie TV più viste"
+
+msgctxt "#31317"
+msgid "Disable collections"
+msgstr "Disattiva collezioni"
+
+# DO NOT TRANSLATE THIS STRING!!!
+msgctxt "#31318"
+msgid "Bingie Episodes"
+msgstr ""
+
+msgctxt "#31319"
+msgid "Trakt Popular TV Shows"
+msgstr "Serie TV popolari su Trakt"
+
+msgctxt "#31320"
+msgid "Enable Top 250 sublabel on video info"
+msgstr "Abilita sottoetichetta Top 250 nelle info video"
+
+msgctxt "#31321"
+msgid "Bingie views"
+msgstr "Viste Bingie"
+
+msgctxt "#31322"
+msgid "Enable Top 250 sublabel on spotlight"
+msgstr "Abilita sottoetichetta Top 250 nello spotlight"
+
+msgctxt "#31323"
+msgid "Top 250 sublabel visibility"
+msgstr "Visibilità sottoetichetta Top 250"
+
+msgctxt "#31324"
+msgid "Hide ratings and studio logo in views"
+msgstr "Nascondi valutazioni e logo dello studio nelle viste"
+
+msgctxt "#31325"
+msgid "Show current weather"
+msgstr "Mostra meteo attuale"
+
+msgctxt "#31326"
+msgid "Trakt Popular Movies"
+msgstr "Film popolari su Trakt"
+
+msgctxt "#31327"
+msgid "Clearlogo/title position (except Bingie views)"
+msgstr "Posizione clearlogo/titolo (tranne viste Bingie)"
+
+msgctxt "#31328"
+msgid "Trakt Trending TV Shows"
+msgstr "Serie TV di tendenza su Trakt"
+
+msgctxt "#31329"
+msgid "Top left"
+msgstr "In alto a sinistra"
+
+msgctxt "#31330"
+msgid "Top center"
+msgstr "In alto al centro"
+
+msgctxt "#31331"
+msgid "Top right"
+msgstr "In alto a destra"
+
+msgctxt "#31332"
+msgid "Movies Trending Today"
+msgstr "Film di tendenza oggi"
+
+msgctxt "#31333"
+msgid "Because you watched"
+msgstr "Perché hai guardato"
+
+msgctxt "#31334"
+msgid "Last Releases Movies"
+msgstr "Ultime uscite film"
+
+msgctxt "#31335"
+msgid "Most Voted Movies"
+msgstr "Film più votati"
+
+msgctxt "#31336"
+msgid "Most Voted TV Shows"
+msgstr "Serie TV più votate"
+
+msgctxt "#31337"
+msgid "Trakt Trending Movies"
+msgstr "Film di tendenza su Trakt"
+
+msgctxt "#31338"
+msgid "Prefer white ratings and studio logo"
+msgstr "Preferisci valutazioni e logo dello studio bianchi"
+
+msgctxt "#31339"
+msgid "Top Rated Movies"
+msgstr "Film più apprezzati"
+
+msgctxt "#31340"
+msgid "Top Rated TV Shows"
+msgstr "Serie TV più apprezzate"
+
+msgctxt "#31341"
+msgid "Total episodes"
+msgstr "Episodi totali"
+
+msgctxt "#31342"
+msgid "Episode number"
+msgstr "Numero episodio"
+
+msgctxt "#31343"
+msgid "Highest Revenue Movies"
+msgstr "Film con i maggiori incassi"
+
+msgctxt "#31344"
+msgid "Scrollbar visibility"
+msgstr "Visibilità barra di scorrimento"
+
+msgctxt "#31346"
+msgid "TMDb Popular TV Shows"
+msgstr "Serie TV popolari su TMDb"
+
+msgctxt "#31347"
+msgid "TMDb Popular Movies"
+msgstr "Film popolari su TMDb"
+
+msgctxt "#31348"
+msgid "Label overlay text color"
+msgstr "Colore testo etichetta in sovrimpressione"
+
+msgctxt "#31349"
+msgid "Label overlay panel color"
+msgstr "Colore pannello etichetta in sovrimpressione"
+
+msgctxt "#31350"
+msgid "Menu colors"
+msgstr "Colori menu"
+
+msgctxt "#31351"
+msgid "Sideblade/options menu panel color"
+msgstr "Colore pannello menu laterale/opzioni"
+
+msgctxt "#31352"
+msgid "TV Mysteries"
+msgstr "Serie TV gialle"
+
+msgctxt "#31353"
+msgid "TV Westerns"
+msgstr "Serie TV western"
+
+msgctxt "#31354"
+msgid "Are you sure you want to restore menu itmes to default settings?"
+msgstr "Vuoi davvero ripristinare le voci del menu alle impostazioni predefinite?"
+
+msgctxt "#31355"
+msgid "Align tags in center"
+msgstr "Allinea i tag al centro"
+
+msgctxt "#31356"
+msgid "Show infopanel right"
+msgstr "Mostra il pannello info a destra"
+
+msgctxt "#31357"
+msgid "IMDB Rating"
+msgstr "Valutazione IMDB"
+
+msgctxt "#31358"
+msgid "Open information instead of playing/opening content (only applies to widgets)"
+msgstr "Apri le informazioni invece di riprodurre/aprire il contenuto (solo per i widget)"
+
+msgctxt "#31359"
+msgid "Select which details to show in video info"
+msgstr "Seleziona quali dettagli mostrare nelle info video"
+
+msgctxt "#31360"
+msgid "Enable ratings"
+msgstr "Abilita valutazioni"
+
+msgctxt "#31361"
+msgid "Global background"
+msgstr "Sfondo globale"
+
+msgctxt "#31362"
+msgid "Enable auto pause on OSD open"
+msgstr "Abilita pausa automatica all'apertura dell'OSD"
+
+msgctxt "#31363"
+msgid "TMDb People"
+msgstr "Persone TMDb"
+
+msgctxt "#31364"
+msgid "TV Animations"
+msgstr "Serie TV animate"
+
+msgctxt "#31365"
+msgid "Footer colors"
+msgstr "Colori piè di pagina"
+
+msgctxt "#31366"
+msgid "You're watching"
+msgstr "Stai guardando"
+
+msgctxt "#31367"
+msgid "Manage skin backups"
+msgstr "Gestisci i backup della skin"
+
+msgctxt "#31368"
+msgid "Manage color themes"
+msgstr "Gestisci temi colore"
+
+msgctxt "#31369"
+msgid "Set icon"
+msgstr "Imposta icona"
+
+msgctxt "#31370"
+msgid "Auto play trailers for spotlight widget"
+msgstr "Riproduci automaticamente i trailer nel widget spotlight"
+
+msgctxt "#31371"
+msgid "No items in My List.[CR]Start adding Movies & TV Shows you like, just press the 'Add to My List' button from information page."
+msgstr "Nessun elemento in La mia lista.[CR]Inizia ad aggiungere i film e le serie TV che ti piacciono: basta premere il pulsante 'Aggiungi a La mia lista' nella pagina delle informazioni."
+
+msgctxt "#31372"
+msgid "TV Crime"
+msgstr "Serie TV poliziesche"
+
+msgctxt "#31373"
+msgid "TV Sci-Fi & Fantasy"
+msgstr "Serie TV di fantascienza e fantasy"
+
+msgctxt "#31374"
+msgid "TV War & Politics"
+msgstr "Serie TV di guerra e politica"
+
+msgctxt "#31375"
+msgid "OSD media/codec info color"
+msgstr "Colore info media/codec OSD"
+
+msgctxt "#31376"
+msgid "TV Kids & Family"
+msgstr "Serie TV per bambini e famiglie"
+
+msgctxt "#31377"
+msgid "TV Documentaries"
+msgstr "Docuserie"
+
+msgctxt "#31378"
+msgid "Use alternative video info dialog"
+msgstr "Usa finestra info video alternativa"
+
+msgctxt "#31379"
+msgid "Set spotlight widget"
+msgstr "Imposta widget spotlight"
+
+msgctxt "#31380"
+msgid "Audio Process Information"
+msgstr "Informazioni elaborazione audio"
+
+msgctxt "#31381"
+msgid "TV Dramas"
+msgstr "Serie TV drammatiche"
+
+msgctxt "#31382"
+msgid "TV Comedies"
+msgstr "Serie TV comiche"
+
+msgctxt "#31383"
+msgid "Customize surprise me hub"
+msgstr "Personalizza hub Sorprendimi"
+
+# DO NOT TRANSLATE THIS STRING!!!
+msgctxt "#31384"
+msgid "Fanart"
+msgstr ""
+
+msgctxt "#31385"
+msgid "Surprise Me"
+msgstr "Sorprendimi"
+
+msgctxt "#31386"
+msgid "TV Action & Adventure"
+msgstr "Serie TV d'azione e avventura"
+
+msgctxt "#31387"
+msgid "Welcome to Bingie"
+msgstr "Benvenuto in Bingie"
+
+msgctxt "#31388"
+msgid ""
+"This skin is designed to simulate Netflix user experience "
+"for TV.[CR]In "
+"order to get everything running as it should, it's recommended to set the "
+"following Kodi options:[CR][CR][COLOR ff41b957]    - Disable mouse[CR]    - Hide "
+"parent folder items[CR]    - Auto focus first unwatched episode"
+"[CR]    - Flatten TV Shows seasons (show all episodes)[CR]    - Set media default action to 'Resume'[/COLOR][CR][CR]Note that this settings are global "
+"and will be valid for all installed skins.[CR]But no worries, all settings "
+"can be reverted in Kodi settings."
+msgstr ""
+"Questa skin è pensata per simulare l'esperienza utente di Netflix "
+"per la TV.[CR]Per far funzionare tutto come previsto, si consiglia di impostare le "
+"seguenti opzioni di Kodi:[CR][CR][COLOR ff41b957]    - Disattiva il mouse[CR]    - Nascondi "
+"la voce cartella superiore[CR]    - Seleziona automaticamente il primo episodio non visto"
+"[CR]    - Appiattisci le stagioni delle serie TV (mostra tutti gli episodi)[CR]    - Imposta l'azione predefinita dei media su 'Riprendi'[/COLOR][CR][CR]Tieni presente che queste impostazioni sono globali "
+"e varranno per tutte le skin installate.[CR]Ma niente paura: tutte le impostazioni "
+"si possono ripristinare dalle impostazioni di Kodi."
+
+msgctxt "#31389"
+msgid "Set recommended options"
+msgstr "Imposta le opzioni consigliate"
+
+msgctxt "#31390"
+msgid "Keep my current settings"
+msgstr "Mantieni le mie impostazioni attuali"
+
+msgctxt "#31391"
+msgid "Change action"
+msgstr "Cambia azione"
+
+msgctxt "#31392"
+msgid "Disable shortcut"
+msgstr "Disattiva scorciatoia"
+
+msgctxt "#31393"
+msgid "Footer icon color"
+msgstr "Colore icone piè di pagina"
+
+msgctxt "#31394"
+msgid "Lyrics colors"
+msgstr "Colori testi delle canzoni"
+
+msgctxt "#31395"
+msgid "With Bingie you can have all of your Kodi and library content in one place, through the use of widgets.[CR][CR]"
+"Home widgets and hubs can be configured from:[CR]"
+"[COLOR white]    - Skin settings -> Configure shortcuts[CR][CR]"
+"The skin is pre-packed with widgets for movies & TV shows.[CR]"
+"If you haven't added files to your video library yet, now is a good time.[CR]"
+"Otherwise, you will start with TMDb Bingie Helper widgets.[/COLOR][CR][CR]"
+"[COLOR ff41b957]TMDb Bingie Helper doesn't play any content by itself. To watch movies or TV shows, you need a separate plugin for that. If you want, you can then configure TMDb Bingie Helper to use it for playing content:[CR]"
+"    - Skin settings -> Supported addons -> TMDb Bingie Helper -> Players[CR]"
+"You can always replace the default skin widgets with your own.[/COLOR]"
+msgstr "Con Bingie puoi avere tutti i contenuti di Kodi e della libreria in un unico posto, grazie ai widget.[CR][CR]"
+"I widget e gli hub della home si configurano da:[CR]"
+"[COLOR white]    - Impostazioni skin -> Configura scorciatoie[CR][CR]"
+"La skin include già dei widget per film e serie TV.[CR]"
+"Se non hai ancora aggiunto file alla libreria video, questo è il momento giusto.[CR]"
+"Altrimenti partirai con i widget di TMDb Bingie Helper.[/COLOR][CR][CR]"
+"[COLOR ff41b957]TMDb Bingie Helper non riproduce alcun contenuto da solo. Per guardare film o serie TV ti serve un plugin separato. Se vuoi, puoi poi configurare TMDb Bingie Helper per usarlo nella riproduzione:[CR]"
+"    - Impostazioni skin -> Add-on supportati -> TMDb Bingie Helper -> Player[CR]"
+"Puoi sempre sostituire i widget predefiniti della skin con i tuoi.[/COLOR]"
+
+msgctxt "#31396"
+msgid "Add videos to library"
+msgstr "Aggiungi video alla libreria"
+
+msgctxt "#31397"
+msgid "Get started with Bingie"
+msgstr "Inizia con Bingie"
+
+msgctxt "#31398"
+msgid "Thriller"
+msgstr "Thriller"
+
+msgctxt "#31399"
+msgid "Westerns"
+msgstr "Western"
+
+msgctxt "#31400"
+msgid "[B]CONFIGURE APPEARANCE SETTINGS[/B][CR][CR]Change skin · Configure language and region · Setup screensaver"
+msgstr "[B]CONFIGURA IMPOSTAZIONI ASPETTO[/B][CR][CR]Cambia skin · Configura lingua e regione · Imposta salvaschermo"
+
+msgctxt "#31401"
+msgid "[B]CONFIGURE MEDIA SETTINGS[/B][CR][CR]Manage your video, music and picture library"
+msgstr "[B]CONFIGURA IMPOSTAZIONI MEDIA[/B][CR][CR]Gestisci la libreria di video, musica e immagini"
+
+msgctxt "#31402"
+msgid "[B]CONFIGURE PLAYER SETTINGS[/B][CR][CR]Configure playback options · Set subtitle style"
+msgstr "[B]CONFIGURA IMPOSTAZIONI PLAYER[/B][CR][CR]Configura le opzioni di riproduzione · Imposta lo stile dei sottotitoli"
+
+msgctxt "#31403"
+msgid "[B]CONFIGURE GAMES SETTINGS[/B][CR][CR]Set gameplay options"
+msgstr "[B]CONFIGURA IMPOSTAZIONI GIOCHI[/B][CR][CR]Imposta le opzioni di gioco"
+
+msgctxt "#31404"
+msgid "[B]FILE MANAGER[/B][CR][CR]Browse and organize files"
+msgstr "[B]GESTIONE FILE[/B][CR][CR]Sfoglia e organizza i file"
+
+msgctxt "#31405"
+msgid "[B]CONFIGURE NETWORK SETTINGS[/B][CR][CR]Configure file sharing and internet access options"
+msgstr "[B]CONFIGURA IMPOSTAZIONI DI RETE[/B][CR][CR]Configura le opzioni di condivisione file e accesso a Internet"
+
+msgctxt "#31406"
+msgid "[B]CONFIGURE SYSTEM SETTINGS[/B][CR][CR]Configure display and audio · Enable debugging"
+msgstr "[B]CONFIGURA IMPOSTAZIONI DI SISTEMA[/B][CR][CR]Configura schermo e audio · Abilita il debug"
+
+msgctxt "#31407"
+msgid "[B]CONFIGURE SKIN SETTINGS[/B][CR][CR]Setup Bingie · Configure home screen and hubs"
+msgstr "[B]CONFIGURA IMPOSTAZIONI SKIN[/B][CR][CR]Configura Bingie · Configura schermata home e hub"
+
+msgctxt "#31408"
+msgid "[B]CONFIGURE ADD-ONS[/B][CR][CR]Browse, install and manage add-ons"
+msgstr "[B]CONFIGURA ADD-ON[/B][CR][CR]Sfoglia, installa e gestisci gli add-on"
+
+msgctxt "#31409"
+msgid "[B]SYSTEM INFO[/B][CR][CR]Summary · Storage · Network · Video · Hardware"
+msgstr "[B]INFO DI SISTEMA[/B][CR][CR]Riepilogo · Archiviazione · Rete · Video · Hardware"
+
+msgctxt "#31410"
+msgid "[B]CONFIGURE LIVE TV SETTINGS[/B][CR][CR]Configure PVR options"
+msgstr "[B]CONFIGURA IMPOSTAZIONI TV IN DIRETTA[/B][CR][CR]Configura le opzioni PVR"
+
+msgctxt "#31411"
+msgid "Additional info text color"
+msgstr "Colore testo info aggiuntive"
+
+msgctxt "#31412"
+msgid "Sublabel text color"
+msgstr "Colore testo sottoetichetta"
+
+msgctxt "#31413"
+msgid "Configure hubs"
+msgstr "Configura hub"
+
+msgctxt "#31414"
+msgid "Mysteries"
+msgstr "Gialli"
+
+msgctxt "#31415"
+msgid "Restore menu items"
+msgstr "Ripristina voci del menu"
+
+msgctxt "#31416"
+msgid "Thumbs down rate value"
+msgstr "Valore voto pollice giù"
+
+msgctxt "#31417"
+msgid "Thumbs Up/Down"
+msgstr "Pollice su/giù"
+
+msgctxt "#31418"
+msgid "Thumbs up rate value"
+msgstr "Valore voto pollice su"
+
+msgctxt "#31419"
+msgid "PVR guide focused item panel color"
+msgstr "Colore pannello elemento selezionato guida PVR"
+
+msgctxt "#31420"
+msgid "Plot & critics"
+msgstr "Trama e critica"
+
+msgctxt "#31421"
+msgid "[B]MANAGE YOUR KODI USER PROFILES[/B][CR][CR]Create new profiles or edit existing ones"
+msgstr "[B]GESTISCI I PROFILI UTENTE DI KODI[/B][CR][CR]Crea nuovi profili o modifica quelli esistenti"
+
+# DO NOT TRANSLATE THIS STRING!!!
+msgctxt "#31422"
+msgid "Panel Details"
+msgstr ""
+
+msgctxt "#31423"
+msgid "Swap poster"
+msgstr "Cambia poster"
+
+# DO NOT TRANSLATE THIS STRING!!!
+msgctxt "#31424"
+msgid "Banner Details"
+msgstr ""
+
+# DO NOT TRANSLATE THIS STRING!!!
+msgctxt "#31425"
+msgid "Banner"
+msgstr ""
+
+# DO NOT TRANSLATE THIS STRING!!!
+msgctxt "#31426"
+msgid "Big Panel"
+msgstr ""
+
+msgctxt "#31427"
+msgid "Romance"
+msgstr "Romantici"
+
+msgctxt "#31428"
+msgid "Sci-Fi"
+msgstr "Fantascienza"
+
+# DO NOT TRANSLATE THIS STRING!!!
+msgctxt "#31429"
+msgid "Poster Showcase"
+msgstr ""
+
+# DO NOT TRANSLATE THIS STRING!!!
+msgctxt "#31430"
+msgid "Big Landscape"
+msgstr ""
+
+# DO NOT TRANSLATE THIS STRING!!!
+msgctxt "#31431"
+msgid "Landscape Single Row"
+msgstr ""
+
+msgctxt "#31432"
+msgid "TMDb Trending Movies"
+msgstr "Film di tendenza su TMDb"
+
+msgctxt "#31433"
+msgid "Rate this title"
+msgstr "Valuta questo titolo"
+
+msgctxt "#31434"
+msgid "Customize movies hub"
+msgstr "Personalizza hub film"
+
+msgctxt "#31435"
+msgid "Animations"
+msgstr "Animazione"
+
+msgctxt "#31436"
+msgid "Disable search suggestions"
+msgstr "Disattiva suggerimenti di ricerca"
+
+# DO NOT TRANSLATE THIS STRING!!!
+msgctxt "#31437"
+msgid "Square Details"
+msgstr ""
+
+msgctxt "#31438"
+msgid "Enable indicator if item is playing or is recording/timer (PVR)"
+msgstr "Abilita indicatore se l'elemento è in riproduzione o in registrazione/timer (PVR)"
+
+# DO NOT TRANSLATE THIS STRING!!!
+msgctxt "#31439"
+msgid "Landscape Details"
+msgstr ""
+
+# DO NOT TRANSLATE THIS STRING!!!
+msgctxt "#31440"
+msgid "Poster Row"
+msgstr ""
+
+# DO NOT TRANSLATE THIS STRING!!!
+msgctxt "#31441"
+msgid "Poster Shift"
+msgstr ""
+
+msgctxt "#31442"
+msgid "History & War"
+msgstr "Storia e guerra"
+
+msgctxt "#31443"
+msgid "IMDB Top 250 TV Shows"
+msgstr "IMDB Top 250 serie TV"
+
+# DO NOT TRANSLATE THIS STRING!!!
+msgctxt "#31444"
+msgid "List Details"
+msgstr ""
+
+# DO NOT TRANSLATE THIS STRING!!!
+msgctxt "#31445"
+msgid "Panel Single Row"
+msgstr ""
+
+msgctxt "#31446"
+msgid "Fantasy"
+msgstr "Fantasy"
+
+msgctxt "#31447"
+msgid "Bingie landscape tag sublabel"
+msgstr "Sottoetichetta tag Bingie Landscape"
+
+msgctxt "#31448"
+msgid "Crime"
+msgstr "Polizieschi"
+
+msgctxt "#31449"
+msgid "Interval for multi-image and random fanart backgrounds"
+msgstr "Intervallo per sfondi multi-immagine e fanart casuali"
+
+msgctxt "#31450"
+msgid "Header colors"
+msgstr "Colori intestazione"
+
+msgctxt "#31451"
+msgid "Kids & Family"
+msgstr "Bambini e famiglie"
+
+msgctxt "#31452"
+msgid "Horror"
+msgstr "Horror"
+
+msgctxt "#31453"
+msgid "TMDb Trending TV Shows"
+msgstr "Serie TV di tendenza su TMDb"
+
+msgctxt "#31454"
+msgid "Movies Trending This Week"
+msgstr "Film di tendenza questa settimana"
+
+msgctxt "#31455"
+msgid "Footer text color"
+msgstr "Colore testo piè di pagina"
+
+msgctxt "#31456"
+msgid "Dramas"
+msgstr "Drammatici"
+
+msgctxt "#31457"
+msgid "Comedies"
+msgstr "Commedie"
+
+msgctxt "#31458"
+msgid "More like this"
+msgstr "Altri titoli simili"
+
+msgctxt "#31459"
+msgid "Button focused text color"
+msgstr "Colore testo pulsante selezionato"
+
+msgctxt "#31460"
+msgid "Text color"
+msgstr "Colore testo"
+
+# DO NOT TRANSLATE THIS STRING!!!
+msgctxt "#31461"
+msgid "Clearlogo"
+msgstr ""
+
+msgctxt "#31462"
+msgid "Color themes"
+msgstr "Temi colore"
+
+msgctxt "#31463"
+msgid "Select a color theme"
+msgstr "Seleziona un tema colore"
+
+msgctxt "#31464"
+msgid "Bingie skin allows you to customize almost every color manually. You can save your customizations as a color theme or reset everything to default."
+msgstr "La skin Bingie ti permette di personalizzare manualmente quasi ogni colore. Puoi salvare le tue personalizzazioni come tema colore o ripristinare tutto ai valori predefiniti."
+
+msgctxt "#31465"
+msgid "Customize submenu"
+msgstr "Personalizza sottomenu"
+
+msgctxt "#31466"
+msgid "Set label"
+msgstr "Imposta etichetta"
+
+msgctxt "#31467"
+msgid "PVR guide progress indicator color"
+msgstr "Colore indicatore di avanzamento guida PVR"
+
+msgctxt "#31468"
+msgid "Content type"
+msgstr "Tipo di contenuto"
+
+msgctxt "#31469"
+msgid "Action & Adventure"
+msgstr "Azione e avventura"
+
+msgctxt "#31470"
+msgid "Details row rating color"
+msgstr "Colore valutazione riga dettagli"
+
+msgctxt "#31471"
+msgid "Adults only panel color"
+msgstr "Colore pannello NC-17 (solo adulti)"
+
+msgctxt "#31472"
+msgid "Customize music hub"
+msgstr "Personalizza hub musica"
+
+msgctxt "#31473"
+msgid "OSD panel color"
+msgstr "Colore pannello OSD"
+
+msgctxt "#31474"
+msgid "Amber"
+msgstr "Ambra"
+
+msgctxt "#31475"
+msgid "Button color"
+msgstr "Colore pulsante"
+
+msgctxt "#31476"
+msgid "Listitem border/panel unfocused color"
+msgstr "Colore non selezionato bordo/pannello elemento"
+
+msgctxt "#31477"
+msgid "Footer text shadow color"
+msgstr "Colore ombra testo piè di pagina"
+
+msgctxt "#31478"
+msgid "OSD text color"
+msgstr "Colore testo OSD"
+
+msgctxt "#31479"
+msgid "Similar"
+msgstr "Simili"
+
+msgctxt "#31480"
+msgid "Play trailer"
+msgstr "Riproduci trailer"
+
+msgctxt "#31481"
+msgid "PVR guide unfocused item text color"
+msgstr "Colore testo elemento non selezionato guida PVR"
+
+msgctxt "#31482"
+msgid "Oscar"
+msgstr "Oscar"
+
+msgctxt "#31483"
+msgid "Trakt Rating"
+msgstr "Valutazione Trakt"
+
+msgctxt "#31484"
+msgid "Home main menu icon underline color"
+msgstr "Colore sottolineatura icone del menu principale della home"
+
+msgctxt "#31485"
+msgid "Radio button and spin control focused/active color"
+msgstr "Colore selezionato/attivo di pulsanti di opzione e selettori"
+
+msgctxt "#31486"
+msgid "General colors"
+msgstr "Colori generali"
+
+msgctxt "#31487"
+msgid "Enable/disable views"
+msgstr "Abilita/disabilita viste"
+
+msgctxt "#31488"
+msgid "Writer"
+msgstr "Sceneggiatore"
+
+msgctxt "#31489"
+msgid "For all content"
+msgstr "Per tutti i contenuti"
+
+msgctxt "#31490"
+msgid "Change widget"
+msgstr "Cambia widget"
+
+msgctxt "#31491"
+msgid "Customize categories hub"
+msgstr "Personalizza hub categorie"
+
+msgctxt "#31492"
+msgid "Play Something Else"
+msgstr "Riproduci qualcos'altro"
+
+msgctxt "#31493"
+msgid "YouTube videos"
+msgstr "Video di YouTube"
+
+msgctxt "#31494"
+msgid "Emmy"
+msgstr "Emmy"
+
+msgctxt "#31495"
+msgid "Scrollbar background color"
+msgstr "Colore sfondo barra di scorrimento"
+
+msgctxt "#31496"
+msgid "Scrollbar unfocused color"
+msgstr "Colore non selezionato barra di scorrimento"
+
+msgctxt "#31497"
+msgid "Scrollbar focused color"
+msgstr "Colore selezionato barra di scorrimento"
+
+msgctxt "#31498"
+msgid "Use fake discart when no discart exists"
+msgstr "Usa un discart finto se il discart non esiste"
+
+msgctxt "#31499"
+msgid "Channel number"
+msgstr "Numero canale"
+
+msgctxt "#31500"
+msgid "Use local trailers only"
+msgstr "Usa solo trailer locali"
+
+msgctxt "#31501"
+msgid "Reload"
+msgstr "Ricarica"
+
+msgctxt "#31502"
+msgid "Golden Globe"
+msgstr "Golden Globe"
+
+msgctxt "#31503"
+msgid "Clock"
+msgstr "Orologio"
+
+msgctxt "#31504"
+msgid "Default music background (if no artist fanart)"
+msgstr "Sfondo musica predefinito (se manca la fanart dell'artista)"
+
+msgctxt "#31505"
+msgid "Busy animation color"
+msgstr "Colore animazione di attesa"
+
+msgctxt "#31506"
+msgid "Customize new & popular hub"
+msgstr "Personalizza hub Nuovi e popolari"
+
+msgctxt "#31507"
+msgid "Layout for widgets"
+msgstr "Layout dei widget"
+
+msgctxt "#31508"
+msgid "Cast in TV Shows"
+msgstr "Nel cast di serie TV"
+
+msgctxt "#31509"
+msgid "Crew in Movies"
+msgstr "Nella troupe di film"
+
+msgctxt "#31510"
+msgid "Crew in TV Shows"
+msgstr "Nella troupe di serie TV"
+
+msgctxt "#31511"
+msgid "Only for episodes"
+msgstr "Solo per gli episodi"
+
+msgctxt "#31512"
+msgid "Media items indicators"
+msgstr "Indicatori elementi multimediali"
+
+msgctxt "#31513"
+msgid "Enable indicator for watched items"
+msgstr "Abilita indicatore per elementi visti"
+
+msgctxt "#31514"
+msgid "Enable indicator for in progress items"
+msgstr "Abilita indicatore per elementi in corso"
+
+msgctxt "#31515"
+msgid "Enable indicator for movie sets"
+msgstr "Abilita indicatore per le raccolte di film"
+
+msgctxt "#31516"
+msgid "Enable indicator for unwatched episodes"
+msgstr "Abilita indicatore per episodi non visti"
+
+msgctxt "#31517"
+msgid "color for indicator background (triangle)"
+msgstr "Colore sfondo indicatore (triangolo)"
+
+msgctxt "#31518"
+msgid "Forced views"
+msgstr "Viste forzate"
+
+msgctxt "#31519"
+msgid "Cast in Movies"
+msgstr "Nel cast di film"
+
+msgctxt "#31520"
+msgid "Widget loading animation color"
+msgstr "Colore animazione di caricamento widget"
+
+msgctxt "#31521"
+msgid "color for indicator image"
+msgstr "Colore immagine indicatore"
+
+msgctxt "#31522"
+msgid "Auto trailers"
+msgstr "Trailer automatici"
+
+msgctxt "#31523"
+msgid "Header settings"
+msgstr "Impostazioni intestazione"
+
+msgctxt "#31524"
+msgid "Autoplay trailer"
+msgstr "Riproduzione automatica trailer"
+
+msgctxt "#31525"
+msgid "Configure header for home screen"
+msgstr "Configura intestazione per la schermata home"
+
+msgctxt "#31526"
+msgid "Configure header for all windows (except home)"
+msgstr "Configura intestazione per tutte le finestre (tranne la home)"
+
+msgctxt "#31527"
+msgid "Premiered in"
+msgstr "Uscito nel"
+
+msgctxt "#31528"
+msgid "Play next episode (TMDb Bingie Helper)"
+msgstr "Riproduci episodio successivo (TMDb Bingie Helper)"
+
+msgctxt "#31529"
+msgid "Posters"
+msgstr "Poster"
+
+msgctxt "#31530"
+msgid "Creator"
+msgstr "Ideatore"
+
+msgctxt "#31531"
+msgid "Created by"
+msgstr "Creato da"
+
+msgctxt "#31532"
+msgid "Critically Acclaimed Movies"
+msgstr "Film acclamati dalla critica"
+
+msgctxt "#31533"
+msgid "Trailers settings"
+msgstr "Impostazioni trailer"
+
+msgctxt "#31534"
+msgid "My list"
+msgstr "La mia lista"
+
+msgctxt "#31535"
+msgid "OSD button focused color"
+msgstr "Colore pulsante selezionato OSD"
+
+msgctxt "#31536"
+msgid "Weather Alerts"
+msgstr "Allerte meteo"
+
+msgctxt "#31537"
+msgid "Flags color"
+msgstr "Colore flag"
+
+msgctxt "#31538"
+msgid "PVR guide focused item text color"
+msgstr "Colore testo elemento selezionato guida PVR"
+
+msgctxt "#31539"
+msgid "Light red"
+msgstr "Rosso chiaro"
+
+msgctxt "#31540"
+msgid "TV Shows Trending This Week"
+msgstr "Serie TV di tendenza questa settimana"
+
+msgctxt "#31541"
+msgid "Directed by"
+msgstr "Regia di"
+
+msgctxt "#31542"
+msgid "Written by"
+msgstr "Scritto da"
+
+msgctxt "#31543"
+msgid "No items in My List.[CR]Start adding Movies & TV Shows you like, just press the 'Add/Remove Favorites' button from information page."
+msgstr "Nessun elemento in La mia lista.[CR]Inizia ad aggiungere i film e le serie TV che ti piacciono: basta premere il pulsante 'Aggiungi/rimuovi preferiti' nella pagina delle informazioni."
+
+msgctxt "#31544"
+msgid "There are no comments for this content."
+msgstr "Non ci sono commenti per questo contenuto."
+
+msgctxt "#31545"
+msgid "in main roles"
+msgstr "nei ruoli principali"
+
+msgctxt "#31546"
+msgid "series with"
+msgstr "serie con"
+
+msgctxt "#31547"
+msgid "OSD progress bar border color"
+msgstr "Colore bordo barra di avanzamento OSD"
+
+msgctxt "#31548"
+msgid "Bingie Top 250 icon color"
+msgstr "Colore icona Top 250 Bingie"
+
+msgctxt "#31549"
+msgid "Play next episode (local library)"
+msgstr "Riproduci episodio successivo (libreria locale)"
+
+msgctxt "#31550"
+msgid "Enable option for a complete keyboard"
+msgstr "Abilita l'opzione per la tastiera completa"
+
+msgctxt "#31551"
+msgid "Parental guidance suggested panel color"
+msgstr "Colore pannello PG (supervisione dei genitori consigliata)"
+
+msgctxt "#31552"
+msgid "General audiences panel color"
+msgstr "Colore pannello G (per tutti)"
+
+msgctxt "#31553"
+msgid "Disable extra fanart"
+msgstr "Disattiva extra fanart"
+
+msgctxt "#31554"
+msgid "Square"
+msgstr "Quadrato"
+
+msgctxt "#31555"
+msgid "Show artist logo on fullscreen music playback"
+msgstr "Mostra il logo dell'artista nella riproduzione musicale a schermo intero"
+
+msgctxt "#31556"
+msgid "Watch It Again TV Shows"
+msgstr "Guarda di nuovo - Serie TV"
+
+msgctxt "#31557"
+msgid "Lyrics unfocused text color"
+msgstr "Colore testo non selezionato dei testi delle canzoni"
+
+msgctxt "#31558"
+msgid "There are no matches for this category."
+msgstr "Nessun risultato per questa categoria."
+
+msgctxt "#31559"
+msgid "Music playback"
+msgstr "Riproduzione musica"
+
+msgctxt "#31560"
+msgid "Channel logo"
+msgstr "Logo canale"
+
+msgctxt "#31561"
+msgid "Additional info icon color"
+msgstr "Colore icona info aggiuntive"
+
+msgctxt "#31562"
+msgid "MPAA font color"
+msgstr "Colore carattere MPAA"
+
+msgctxt "#31563"
+msgid "Popular"
+msgstr "Popolari"
+
+msgctxt "#31564"
+msgid "Widgets"
+msgstr "Widget"
+
+msgctxt "#31565"
+msgid "OSD info panel"
+msgstr "Pannello info OSD"
+
+msgctxt "#31566"
+msgid "Shows"
+msgstr "Serie TV"
+
+# DO NOT TRANSLATE THIS STRING!!!
+msgctxt "#31567"
+msgid "Simple list (PVR)"
+msgstr ""
+
+msgctxt "#31568"
+msgid "Enable indicator for unwatched items"
+msgstr "Abilita indicatore per elementi non visti"
+
+msgctxt "#31569"
+msgid "Media listitem unfocused text color"
+msgstr "Colore testo elemento multimediale non selezionato"
+
+msgctxt "#31570"
+msgid "Media listitem focused text color"
+msgstr "Colore testo elemento multimediale selezionato"
+
+msgctxt "#31571"
+msgid "Media listitem focused panel color"
+msgstr "Colore pannello elemento multimediale selezionato"
+
+msgctxt "#31572"
+msgid "Additional info text color (video info dialog)"
+msgstr "Colore testo info aggiuntive (finestra info video)"
+
+msgctxt "#31573"
+msgid "OSD progress bar buffer cache color"
+msgstr "Colore cache del buffer barra di avanzamento OSD"
+
+msgctxt "#31574"
+msgid "Background color diffuse"
+msgstr "Colore diffuso dello sfondo"
+
+msgctxt "#31575"
+msgid "Prefer mini TV channels list on fullscreen"
+msgstr "Preferisci il mini elenco canali TV a schermo intero"
+
+msgctxt "#31576"
+msgid "Landscape"
+msgstr "Orizzontale"
+
+msgctxt "#31577"
+msgid "Hardware decoding"
+msgstr "Decodifica hardware"
+
+msgctxt "#31578"
+msgid "Widget"
+msgstr "Widget"
+
+msgctxt "#31579"
+msgid "color for play icon"
+msgstr "Colore icona di riproduzione"
